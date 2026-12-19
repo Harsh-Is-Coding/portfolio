@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "version": "0.1.0",
-  "homepage": "https://mellostar25.github.io/portfolio",
+  "homepage": "https://harsh-is-coding.github.io/portfolio",
   "private": true,
   "dependencies": {
     "@react-pdf/renderer": "^2.2.0",

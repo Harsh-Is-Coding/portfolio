@@ -3,6 +3,7 @@ import { Container, Row, Col } from "react-bootstrap";
 import Particle from "../Particle";
 import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
+import Experience from "./Experience";
 import laptopImg from "../../Assets/image.png";
 
 
@@ -34,14 +35,16 @@ function About() {
           </Col>
         </Row>
         <h1 className="project-heading">
+          Work <strong className="purple">Experience </strong>
+        </h1>
+
+        <Experience />
+
+        <h1 className="project-heading">
           Professional <strong className="purple">Skillset </strong>
         </h1>
 
         <Techstack />
-
-        
-
-        
       </Container>
     </Container>
   );

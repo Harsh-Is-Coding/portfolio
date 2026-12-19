@@ -2,11 +2,7 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import myImg from "../../Assets/avatar.svg";
 import Tilt from "react-parallax-tilt";
-import {
-  AiFillGithub,
-  AiOutlineTwitter,
-  AiFillInstagram,
-} from "react-icons/ai";
+import { AiFillGithub, AiOutlineMail } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 
 function Home2() {
@@ -21,33 +17,33 @@ function Home2() {
             <p className="home-about-body">
             I fell in love with programming, and I've learned quite a bit along the way! 😊
               <br />
-              <br />I am fluent in classics like
+              <br />I work mostly in
               <i>
-                <b className="purple"> Python, C++, and JavaScript. </b>
+                <b className="purple"> Java, Python, and TypeScript</b>
               </i>
+              , with some C++ along the way.
               <br />
               <br />
-              My fields of interest include building &nbsp;
+              I enjoy building{" "}
               <i>
-                <b className="purple">Innovative Web Technologies and Products </b>  in areas related to{" "}
-                <b className="purple">
-                  AI and Cloud Technologies.
-                </b>
+                <b className="purple">back end services and REST APIs </b>
               </i>
+              with <b className="purple">Spring Boot</b> and{" "}
+              <b className="purple">Node.js</b>, full stack apps with{" "}
+              <b className="purple">React</b>,{" "}
+              <i>
+                <b className="purple">AI-powered apps</b>
+              </i>{" "}
+              built on LLMs and vector embeddings, and real-time robotics
+              software in <b className="purple">C++ and ROS</b>.
               <br />
               <br />
-              Whenever possible, I also apply my passion for developing products
-              with <b className="purple">React.js</b> and
+              On the cloud side, I ship with
               <i>
-                <b className="purple">
-                  {" "}
-                  Modern Tools  
-                </b>
+                <b className="purple"> AWS, Docker, and CI/CD pipelines</b>
               </i>
-              &nbsp; like
-              <i>
-                <b className="purple"> AWS and PostgreSQL.</b>
-              </i>
+              , backed by <b className="purple">PostgreSQL</b> and{" "}
+              <b className="purple">MongoDB</b>.
             </p>
           </Col>
           <Col md={4} className="myAvtar">
@@ -84,7 +80,15 @@ function Home2() {
                   <FaLinkedinIn />
                 </a>
               </li>
-              
+              <li className="social-icons">
+                <a
+                  href="mailto:harshshukla1912@gmail.com"
+                  className="icon-colour  home-social-icons"
+                  aria-label="Email"
+                >
+                  <AiOutlineMail />
+                </a>
+              </li>
             </ul>
           </Col>
         </Row>

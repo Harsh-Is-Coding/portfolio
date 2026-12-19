@@ -28,10 +28,11 @@ function Projects() {
           <ProjectCard
               imgPath={badge}
               isBlog={false}
-              title="Badge"
-              description="Badge is a web-based professional networking platform designed for hackathons, conferences, and career fairs. It uses AI-powered identity extraction, vector embeddings, and 3D visualization to help attendees make meaningful connections based on professional compatibility rather than superficial metrics."
+              title="Badge (UofTHacks 13 Winner)"
+              description="An AI-powered networking platform for hackathons, conferences, and career fairs. A full stack React and TypeScript app on Convex serverless functions, so profile edits and new matches show up on every attendee's screen in real time, with Clerk for authentication. Its matching engine parses resumes with Gemini LLMs, stores vector embeddings, and ranks the top 10 of 300 attendees by cosine similarity in under 50 ms."
               ghLink="https://github.com/RajanChavada/Badge"
               demoLink="https://devpost.com/software/badge"
+              demoLabel="Devpost"
             />
           </Col>
           <Col md={4} className="project-card">
@@ -61,6 +62,7 @@ function Projects() {
               title="SevaHub"
               description="Seva Hub focuses on providing volunteering access to more people and connecting coordinators and volunteers with each other"
               ghLink="https://devpost.com/software/seva-hub"
+              linkLabel="Devpost"
             />
           </Col>
           <Col md={4} className="project-card">
@@ -90,6 +92,7 @@ function Projects() {
               title="CyberSecure System"
               description="A cutting-edge cybersecurity system featuring facial recognition login, a secure password manager, and encrypted file sharing to ensure privacy and data protection."
               ghLink="https://www.linkedin.com/posts/harsh-shukla-2005hs_engineeringexcellence-cybersecurityinnovation-activity-7264444646985027584-Mh1v?utm_source=share&utm_medium=member_desktop"
+              linkLabel="LinkedIn Post"
             />
           </Col>
 
@@ -98,7 +101,7 @@ function Projects() {
               imgPath={robotics}
               isBlog={false}
               title="Vex Robotics"
-              description="Developed a Vex Robotics robot which included a automous mode and a driver controlled mode"
+              description="Developed a Vex Robotics robot with an autonomous mode and a driver-controlled mode."
               ghLink="https://github.com/JayPrograms/Robot-Routing-Program"
             />
           </Col>
@@ -107,8 +110,10 @@ function Projects() {
               imgPath={personal}
               isBlog={false}
               title="Personal Website"
-              description="This is my personal website that I created using React"
+              description="This is my personal website that I created using React."
               ghLink="https://github.com/Harsh-Is-Coding/portfolio"
+              demoLink="https://harsh-is-coding.github.io/portfolio/"
+              demoLabel="Live Site"
             />
           </Col>
           

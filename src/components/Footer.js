@@ -1,10 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import {
-  AiFillGithub,
-  AiOutlineTwitter,
-  AiFillInstagram,
-} from "react-icons/ai";
+import { AiFillGithub, AiOutlineMail } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 
 function Footer() {
@@ -41,7 +37,15 @@ function Footer() {
                 <FaLinkedinIn />
               </a>
             </li>
-            
+            <li className="social-icons">
+              <a
+                href="mailto:harshshukla1912@gmail.com"
+                style={{ color: "white" }}
+                aria-label="Email"
+              >
+                <AiOutlineMail />
+              </a>
+            </li>
           </ul>
         </Col>
       </Row>

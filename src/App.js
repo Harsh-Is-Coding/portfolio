@@ -6,8 +6,10 @@ import About from "./components/About/About";
 import Projects from "./components/Projects/Projects";
 import Footer from "./components/Footer";
 import Resume from "./components/Resume/ResumeNew";
+// HashRouter because GitHub Pages has no server-side routing: with
+// BrowserRouter, opening or refreshing /portfolio/about returned a 404.
 import {
-  BrowserRouter as Router,
+  HashRouter as Router,
   Route,
   Routes,
   Navigate
